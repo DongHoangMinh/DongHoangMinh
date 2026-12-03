@@ -2,6 +2,8 @@
 
 I build embedded and IoT projects, from ESP32 firmware to the web backend.
 
+I study Control Engineering and Automation at SEEE, HUST.
+
 ## Tech stack
 - **Embedded:** ESP32, ESP-IDF, FreeRTOS
 - **Networking:** Wi-Fi, UDP, MQTT, Wireshark
