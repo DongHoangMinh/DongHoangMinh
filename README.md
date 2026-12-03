@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Minh 👋
 
-<!--
-**DongHoangMinh/DongHoangMinh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build embedded and IoT projects, from ESP32 firmware to the web backend.
 
-Here are some ideas to get you started:
+## Tech stack
+- **Embedded:** ESP32, ESP-IDF, FreeRTOS
+- **Networking:** Wi-Fi, UDP, MQTT, Wireshark
+- **Backend:** Node.js, Express, Socket.IO, PostgreSQL, Sequelize
+- **Tools:** Python, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [ESPHOOK](https://github.com/DongHoangMinh/ESPHOOK): ESP32 network frame capture with live Wireshark streaming and capture-time statistics
+- [PRO1](https://github.com/DongHoangMinh/PRO1): IoT pipeline from a BH1750 light sensor on ESP32 through MQTT to a database and web interface
